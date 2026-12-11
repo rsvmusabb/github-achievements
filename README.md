@@ -1,7 +1,15 @@
 # 🏆 github-achievements
 
-[![Stars](https://img.shields.io/github/stars/rsvmusabb/github-achievements)](https://github.com/rsvmusabb/github-achievements/stargazers)
-[![Forks](https://img.shields.io/github/forks/rsvmusabb/github-achievements)](https://github.com/rsvmusabb/github-achievements/network/members)
+<p align="center">
+  <img src="https://img.shields.io/badge/Markdown-083FA1" alt="Markdown">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/github-achievements" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/github-achievements" alt="Repo size">
+</p>
+
+<p align="center"><i>Pull Shark · Quickdraw · YOLO · Tanggal dan syarat tiap lencana</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=md,github" alt="Tech"></p>
 
 Catatan achievement GitHub lyssandr, disimpan di fork ini supaya riwayat lencananya gampang dilihat lagi.
 
